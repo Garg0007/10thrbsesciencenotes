@@ -1,0 +1,2492 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>GYANU AI स्मार्ट नोट्स हब | RBSE कक्षा 10 विज्ञान — ऋषि सर</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Secure In-Page PDF.js Rendering Engine (Zero Download / Zero Print Toolbar) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-mid: #1d4ed8;
+      --primary-light: #3b82f6;
+      --accent: #f97316;
+      --accent-dark: #ea580c;
+      --success: #16a34a;
+      --success-bg: #dcfce7;
+      --warning: #eab308;
+      --bg-main: #f0f4f8;
+      --card-bg: #ffffff;
+      --text-main: #0f172a;
+      --text-muted: #475569;
+      --border-color: #cbd5e1;
+      --reader-grad: linear-gradient(135deg, #0f172a 0%, #1e3a8a 60%, #1d4ed8 100%);
+      --header-grad: linear-gradient(135deg, #1e3a8a 0%, #2563eb 55%, #f97316 100%);
+      --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 14px 34px rgba(30, 58, 138, 0.18);
+    }
+
+    body.dark-mode {
+      --bg-main: #0b1120;
+      --card-bg: #1e293b;
+      --text-main: #f8fafc;
+      --text-muted: #94a3b8;
+      --border-color: #334155;
+      --reader-grad: linear-gradient(135deg, #020617 0%, #0f172a 60%, #1e3a8a 100%);
+      --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+      --shadow-lg: 0 14px 34px rgba(0, 0, 0, 0.55);
+    }
+
+    /* ANTI-COPY & ANTI-PRINT PROTECTION */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Noto Sans Devanagari', 'Poppins', sans-serif;
+      -webkit-tap-highlight-color: transparent;
+      -webkit-user-select: none;
+      -moz-user-select: none;
+      -ms-user-select: none;
+      user-select: none;
+      -webkit-touch-callout: none;
+    }
+
+    @media print {
+      body { display: none !important; }
+    }
+
+    input, select {
+      -webkit-user-select: text;
+      -moz-user-select: text;
+      -ms-user-select: text;
+      user-select: text;
+    }
+
+    body {
+      background-color: var(--bg-main);
+      color: var(--text-main);
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      padding-bottom: 48px;
+    }
+
+    body.fs-lock {
+      overflow: hidden;
+    }
+
+    .app-container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 12px 14px;
+    }
+
+    /* ================= HEADER (CLEAN 4-BUTTON STANDARD) ================= */
+    .top-header {
+      background: var(--header-grad);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 18px 22px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .brand-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .owl-logo {
+      width: 64px;
+      height: 64px;
+      background: #ffffff;
+      border-radius: 50%;
+      padding: 3px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.28);
+      border: 3px solid #fde047;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .owl-logo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+    }
+
+    .brand-titles h1 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      line-height: 1.24;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.25);
+    }
+
+    .brand-titles p {
+      font-size: 0.87rem;
+      opacity: 0.95;
+      font-weight: 500;
+      margin-top: 2px;
+    }
+
+    .greeting-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(6px);
+      padding: 3px 12px;
+      border-radius: 999px;
+      font-size: 0.77rem;
+      font-weight: 700;
+      margin-top: 6px;
+      border: 1px solid rgba(255,255,255,0.36);
+      cursor: pointer;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .action-btn {
+      background: rgba(255, 255, 255, 0.18);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      padding: 9px 14px;
+      border-radius: 12px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .action-btn:hover {
+      background: rgba(255, 255, 255, 0.3);
+      transform: translateY(-1px);
+    }
+
+    .home-btn {
+      background: rgba(255, 255, 255, 0.96);
+      color: #1e3a8a;
+      border: none;
+      box-shadow: 0 4px 12px rgba(15, 23, 42, 0.22);
+    }
+
+    .home-btn:hover {
+      background: #ffffff;
+      color: #1d4ed8;
+    }
+
+    .intro-trigger-btn {
+      background: linear-gradient(135deg, #f59e0b, #ea580c);
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(234, 88, 12, 0.35);
+    }
+
+    .feedback-btn {
+      background: linear-gradient(135deg, #25D366, #16a34a);
+      border: none;
+      color: #fff;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.35);
+    }
+
+    /* ================= PROGRESS DASHBOARD ================= */
+    .stats-dashboard {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 14px 18px;
+      margin-top: 14px;
+      box-shadow: var(--shadow-md);
+      border: 1.5px solid var(--border-color);
+    }
+
+    .stats-top-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .stat-badges {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .stat-chip {
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 0.83rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .chip-total { background: rgba(59, 130, 246, 0.12); color: #1d4ed8; }
+    .chip-done { background: rgba(22, 163, 74, 0.14); color: #15803d; }
+    .chip-rem { background: rgba(249, 115, 22, 0.14); color: #c2410c; }
+
+    body.dark-mode .chip-total { color: #60a5fa; }
+    body.dark-mode .chip-done { color: #4ade80; }
+    body.dark-mode .chip-rem { color: #fb923c; }
+
+    .reset-sm-btn {
+      background: var(--bg-main);
+      color: var(--text-muted);
+      border: 1.5px solid var(--border-color);
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .reset-sm-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent-dark);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: var(--bg-main);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #16a34a, #22c55e, #f97316);
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+
+    /* ================= QUICK CHAPTER JUMP ================= */
+    .quick-select-bar {
+      margin-top: 14px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .chapter-dropdown {
+      flex: 1;
+      min-width: 240px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      border: 2px solid var(--border-color);
+      background: var(--card-bg);
+      color: var(--text-main);
+      font-size: 0.92rem;
+      font-weight: 700;
+      outline: none;
+      cursor: pointer;
+      box-shadow: var(--shadow-md);
+    }
+
+    .chapter-dropdown:focus {
+      border-color: var(--primary-light);
+    }
+
+    /* ================= SMART PDF READER + CHEAT-SHEET GRID ================= */
+    .reader-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 16px;
+      margin-top: 16px;
+      align-items: stretch;
+    }
+
+    @media (max-width: 900px) {
+      .reader-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .pdf-viewer-card {
+      background: var(--reader-grad);
+      color: #ffffff;
+      border-radius: 22px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: relative;
+    }
+
+    /* IN-APP EXPANDED FULLSCREEN READER MODE */
+    .pdf-viewer-card.fullscreen-reader {
+      position: fixed;
+      inset: 0;
+      z-index: 9995;
+      border-radius: 0;
+      height: 100vh;
+      height: 100dvh;
+      width: 100vw;
+      padding: 12px 14px;
+      margin: 0;
+    }
+
+    .pdf-viewer-card.fullscreen-reader .pdf-viewport {
+      height: auto;
+      flex: 1;
+      min-height: 0;
+    }
+
+    .viewer-top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .live-reader-badge {
+      background: rgba(249, 115, 22, 0.25);
+      border: 1px solid #f97316;
+      color: #fed7aa;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .resume-badge {
+      font-size: 0.72rem;
+      font-weight: 800;
+      background: rgba(253, 224, 71, 0.2);
+      border: 1px solid #fde047;
+      color: #fef08a;
+      padding: 3px 10px;
+      border-radius: 999px;
+      display: none;
+    }
+
+    .viewer-title-area {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .viewer-ch-tag {
+      font-size: 0.81rem;
+      color: #93c5fd;
+      font-weight: 700;
+    }
+
+    .viewer-main-title {
+      font-size: 1.22rem;
+      font-weight: 800;
+      color: #ffffff;
+      line-height: 1.32;
+    }
+
+    /* PDF.js Protected Toolbar (Zero Download / Zero Print) */
+    .pdf-toolbar {
+      background: rgba(2, 6, 23, 0.62);
+      border: 1.5px solid rgba(255, 255, 255, 0.16);
+      border-radius: 13px;
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tb-group {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .tb-btn {
+      min-width: 34px;
+      height: 34px;
+      padding: 0 9px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      background: rgba(255, 255, 255, 0.14);
+      color: #ffffff;
+      font-size: 0.8rem;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      transition: background 0.15s ease;
+    }
+
+    .tb-btn:hover:not(:disabled) {
+      background: rgba(255, 255, 255, 0.26);
+    }
+
+    .tb-btn:disabled {
+      opacity: 0.4;
+      cursor: not-allowed;
+    }
+
+    .tb-btn.accent-tb {
+      background: #f97316;
+      border-color: #f97316;
+    }
+
+    .tb-btn.accent-tb:hover {
+      background: #ea580c;
+    }
+
+    .zoom-readout {
+      font-size: 0.78rem;
+      font-weight: 800;
+      color: #e2e8f0;
+      min-width: 44px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .page-select {
+      height: 34px;
+      padding: 0 8px;
+      border-radius: 9px;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      background: rgba(15, 23, 42, 0.9);
+      color: #ffffff;
+      font-size: 0.78rem;
+      font-weight: 800;
+      outline: none;
+      cursor: pointer;
+    }
+
+    /* Continuous-Scroll Protected PDF Viewport */
+    .pdf-viewport {
+      width: 100%;
+      height: 520px;
+      background: #0b1222;
+      border-radius: 15px;
+      border: 2px solid rgba(255, 255, 255, 0.18);
+      overflow: auto;
+      position: relative;
+      padding: 14px 10px;
+      -webkit-overflow-scrolling: touch;
+      scroll-behavior: smooth;
+    }
+
+    .pdf-pages-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+    }
+
+    .pdf-page-slot {
+      position: relative;
+      background: #ffffff;
+      border-radius: 8px;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .pdf-page-slot canvas {
+      display: block;
+      pointer-events: none;
+    }
+
+    .page-placeholder-msg {
+      color: #64748b;
+      font-size: 0.84rem;
+      font-weight: 700;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .page-num-pill {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      background: rgba(15, 23, 42, 0.72);
+      color: #ffffff;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      pointer-events: none;
+    }
+
+    /* Loading & Coming Soon Cards inside Viewport */
+    .viewport-state-card {
+      min-height: 100%;
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px 18px;
+      gap: 12px;
+      color: #e2e8f0;
+    }
+
+    .loader-spinner {
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      border: 4px solid rgba(255, 255, 255, 0.18);
+      border-top-color: #f97316;
+      animation: spin 0.85s linear infinite;
+    }
+
+    @keyframes spin {
+      to { transform: rotate(360deg); }
+    }
+
+    .load-bar-track {
+      width: 220px;
+      max-width: 85%;
+      height: 8px;
+      background: rgba(255, 255, 255, 0.15);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .load-bar-fill {
+      height: 100%;
+      width: 12%;
+      background: linear-gradient(90deg, #f97316, #fde047);
+      border-radius: 999px;
+      transition: width 0.2s ease;
+    }
+
+    .soon-icon-circle {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: rgba(249, 115, 22, 0.2);
+      border: 2px solid #f97316;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+    }
+
+    .soon-pill {
+      background: rgba(234, 179, 8, 0.2);
+      border: 1px solid #facc15;
+      color: #fef08a;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+    }
+
+    .soon-alt-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      width: 100%;
+      max-width: 420px;
+      margin-top: 4px;
+    }
+
+    @media (max-width: 460px) {
+      .soon-alt-grid { grid-template-columns: 1fr; }
+    }
+
+    .soon-alt-link {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      color: #ffffff;
+      text-decoration: none;
+      padding: 9px 10px;
+      border-radius: 11px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      transition: background 0.2s;
+    }
+
+    .soon-alt-link:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .soon-wa-cta {
+      background: #25D366;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 12px;
+      font-size: 0.84rem;
+      font-weight: 800;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 4px;
+    }
+
+    .viewer-controls {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .v-btn {
+      flex: 1;
+      min-width: 115px;
+      min-height: 42px;
+      padding: 9px 11px;
+      border-radius: 11px;
+      font-size: 0.82rem;
+      font-weight: 800;
+      border: none;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .v-btn:disabled {
+      opacity: 0.42;
+      cursor: not-allowed;
+    }
+
+    .btn-nav-ch {
+      background: rgba(255, 255, 255, 0.15);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      flex: 0.75;
+    }
+    .btn-nav-ch:hover:not(:disabled) { background: rgba(255, 255, 255, 0.26); }
+
+    .btn-mark-read { background: #f97316; color: #ffffff; flex: 1.2; }
+    .btn-mark-read:hover { background: #ea580c; }
+
+    .btn-wa-share { background: #25D366; color: #ffffff; flex: 0.9; }
+    .btn-wa-share:hover { background: #16a34a; }
+
+    /* Right Side: 1-Minute Revision Cheat-Sheet */
+    .cheatsheet-card {
+      background: var(--card-bg);
+      border-radius: 22px;
+      padding: 20px;
+      box-shadow: var(--shadow-md);
+      border: 2px solid rgba(59, 130, 246, 0.25);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .cs-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-bottom: 2px dashed var(--border-color);
+      padding-bottom: 10px;
+      margin-bottom: 12px;
+    }
+
+    .cs-header h3 {
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: var(--primary-mid);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    body.dark-mode .cs-header h3 { color: #60a5fa; }
+
+    .cs-badge {
+      background: #fef3c7;
+      color: #b45309;
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid #fde68a;
+    }
+
+    .cs-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .cs-list li {
+      font-size: 0.91rem;
+      background: var(--bg-main);
+      padding: 10px 12px;
+      border-radius: 11px;
+      border-left: 4px solid var(--accent);
+      font-weight: 500;
+    }
+
+    .cs-formula-box {
+      background: linear-gradient(135deg, rgba(234, 179, 8, 0.12), rgba(249, 115, 22, 0.12));
+      border: 1.5px solid rgba(249, 115, 22, 0.35);
+      border-radius: 12px;
+      padding: 12px;
+    }
+
+    .cs-formula-title {
+      font-size: 0.8rem;
+      font-weight: 800;
+      color: var(--accent-dark);
+      margin-bottom: 4px;
+    }
+    body.dark-mode .cs-formula-title { color: #fdba74; }
+
+    .cs-formula-text {
+      font-size: 0.91rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .cs-tip-strip {
+      font-size: 0.79rem;
+      color: var(--text-muted);
+      background: var(--bg-main);
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border-color);
+      font-weight: 600;
+    }
+
+    /* ================= FILTER & SEARCH CONTROLS ================= */
+    .library-controls {
+      margin-top: 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter-tab {
+      background: var(--card-bg);
+      color: var(--text-main);
+      border: 1.5px solid var(--border-color);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s;
+    }
+
+    .filter-tab.active {
+      background: var(--primary-mid);
+      color: #ffffff;
+      border-color: var(--primary-mid);
+      box-shadow: 0 4px 12px rgba(29, 78, 216, 0.3);
+    }
+
+    .search-input {
+      padding: 10px 15px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border-color);
+      background: var(--card-bg);
+      color: var(--text-main);
+      font-size: 0.88rem;
+      min-width: 240px;
+      outline: none;
+    }
+
+    .search-input:focus {
+      border-color: var(--primary-light);
+    }
+
+    @media (max-width: 640px) {
+      .search-input { width: 100%; min-width: 0; }
+      .brand-titles h1 { font-size: 1.22rem; }
+      .owl-logo { width: 54px; height: 54px; }
+      .pdf-viewport { height: 460px; }
+    }
+
+    /* ================= 13 CHAPTERS BOOKSHELF GRID ================= */
+    .bookshelf-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 15px;
+      margin-top: 15px;
+    }
+
+    .note-card {
+      background: var(--card-bg);
+      border-radius: 18px;
+      padding: 16px;
+      border: 2px solid var(--border-color);
+      box-shadow: var(--shadow-md);
+      transition: all 0.22s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .note-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--primary-light);
+    }
+
+    .note-card.active-reading {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.2);
+    }
+
+    .note-card.read-done {
+      border-color: var(--success);
+      background: linear-gradient(to bottom right, var(--card-bg), rgba(22, 163, 74, 0.06));
+    }
+
+    .note-card.coming-soon-card {
+      opacity: 0.94;
+      border-style: dashed;
+    }
+
+    .nc-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+
+    .nc-cat-badge {
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .cat-chem { background: #dbeafe; color: #1e40af; }
+    .cat-bio { background: #dcfce7; color: #166534; }
+    .cat-phy { background: #fef3c7; color: #92400e; }
+
+    .nc-status-badge {
+      font-size: 0.72rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .status-live {
+      background: #dcfce7;
+      color: #15803d;
+      border: 1px solid #86efac;
+    }
+
+    .status-soon {
+      background: #fef9c3;
+      color: #a16207;
+      border: 1px solid #fde047;
+    }
+
+    .nc-title {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.35;
+      margin-bottom: 6px;
+    }
+
+    .nc-summary {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      background: var(--bg-main);
+      padding: 8px 10px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      border-left: 3px solid var(--primary-light);
+    }
+
+    .nc-btn-group {
+      display: flex;
+      gap: 7px;
+      margin-top: auto;
+    }
+
+    .nc-btn {
+      flex: 1;
+      min-height: 40px;
+      padding: 8px 10px;
+      border-radius: 10px;
+      font-size: 0.8rem;
+      font-weight: 700;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      text-decoration: none;
+      transition: all 0.2s;
+    }
+
+    .nc-btn.btn-read {
+      background: var(--primary-mid);
+      color: #ffffff;
+      border-color: var(--primary-mid);
+      flex: 1.4;
+    }
+
+    .nc-btn.btn-read.soon-btn {
+      background: rgba(249, 115, 22, 0.14);
+      color: var(--accent-dark);
+      border-color: rgba(249, 115, 22, 0.45);
+    }
+    body.dark-mode .nc-btn.btn-read.soon-btn { color: #fdba74; }
+
+    .nc-btn.btn-read.active-btn {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .nc-btn.btn-tick.is-done {
+      background: rgba(22, 163, 74, 0.14);
+      color: #15803d;
+      border-color: var(--success);
+    }
+    body.dark-mode .nc-btn.btn-tick.is-done { color: #4ade80; }
+
+    /* ================= MODALS ================= */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.76);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 9998;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: var(--card-bg);
+      color: var(--text-main);
+      border-radius: 22px;
+      padding: 22px;
+      width: 100%;
+      max-width: 560px;
+      border: 2.5px solid var(--primary-mid);
+      box-shadow: 0 24px 54px rgba(0,0,0,0.45);
+      max-height: 88vh;
+      overflow-y: auto;
+    }
+
+    .modal-box.compact-box {
+      max-width: 400px;
+      text-align: center;
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1.5px solid var(--border-color);
+    }
+
+    .modal-header h2 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--primary-mid);
+    }
+    body.dark-mode .modal-header h2 { color: #60a5fa; }
+
+    .close-x {
+      background: var(--bg-main);
+      border: 1.5px solid var(--border-color);
+      color: var(--text-main);
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .intro-script-box {
+      background: var(--bg-main);
+      border-left: 4px solid var(--accent);
+      border-radius: 14px;
+      padding: 14px 16px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .intro-script-box ol { margin: 8px 0 8px 20px; }
+    .intro-script-box li { margin-bottom: 5px; }
+
+    .intro-wa-note {
+      margin-top: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(37, 211, 102, 0.12);
+      border: 1px solid rgba(22, 163, 74, 0.35);
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    .modal-audio-controls {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .audio-cta {
+      flex: 1;
+      padding: 11px 16px;
+      border-radius: 12px;
+      border: none;
+      font-size: 0.88rem;
+      font-weight: 800;
+      cursor: pointer;
+      color: #fff;
+      background: linear-gradient(135deg, #1d4ed8, #f97316);
+    }
+
+    .audio-cta.stop {
+      background: #ef4444;
+      flex: 0.5;
+    }
+
+    .modal-input {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 2px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.94rem;
+      font-weight: 600;
+      margin: 12px 0;
+      outline: none;
+    }
+
+    .reset-option-btn {
+      width: 100%;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border-color);
+      background: var(--bg-main);
+      color: var(--text-main);
+      font-size: 0.86rem;
+      font-weight: 800;
+      cursor: pointer;
+      margin-top: 8px;
+    }
+
+    .reset-option-btn.warn {
+      background: rgba(249, 115, 22, 0.14);
+      border-color: #f97316;
+      color: #c2410c;
+    }
+    body.dark-mode .reset-option-btn.warn { color: #fdba74; }
+
+    .reset-option-btn.danger {
+      background: rgba(239, 68, 68, 0.14);
+      border-color: #ef4444;
+      color: #b91c1c;
+    }
+    body.dark-mode .reset-option-btn.danger { color: #fca5a5; }
+
+    /* ================= TOAST, FOOTER & COPYRIGHT ================= */
+    .toast-box {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(120px);
+      background: #0f172a;
+      color: #ffffff;
+      border: 2px solid #f97316;
+      padding: 12px 20px;
+      border-radius: 14px;
+      font-size: 0.88rem;
+      font-weight: 700;
+      box-shadow: 0 14px 32px rgba(0,0,0,0.45);
+      z-index: 9999;
+      opacity: 0;
+      pointer-events: none;
+      transition: transform 0.35s ease, opacity 0.35s ease;
+      max-width: 92vw;
+      text-align: center;
+    }
+
+    .toast-box.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    .footer-card {
+      margin-top: 26px;
+      background: var(--header-grad);
+      color: #ffffff;
+      border-radius: 20px;
+      padding: 18px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      box-shadow: var(--shadow-md);
+    }
+
+    .wa-btn {
+      background: #25D366;
+      color: #ffffff;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.88rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .copyright-strip {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--text-muted);
+      padding: 10px;
+      border-top: 1.5px solid var(--border-color);
+    }
+
+    /* ================= UNAUTHORIZED LOCK SCREEN ================= */
+    .lock-screen {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0f172a;
+      color: #ffffff;
+      padding: 24px;
+      text-align: center;
+    }
+    .lock-card {
+      background: #1e293b;
+      border: 2px solid #ef4444;
+      border-radius: 22px;
+      padding: 32px 24px;
+      max-width: 480px;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    }
+    .lock-card h1 { color: #f87171; font-size: 1.45rem; margin-bottom: 10px; }
+    .lock-card p { color: #cbd5e1; font-size: 0.94rem; margin-bottom: 14px; }
+
+    .confetti-piece {
+      position: fixed;
+      width: 10px;
+      height: 10px;
+      top: -10px;
+      z-index: 9999;
+      pointer-events: none;
+      animation: fall 2.5s linear forwards;
+    }
+
+    @keyframes fall {
+      to {
+        transform: translateY(100vh) rotate(720deg);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="app-container" id="mainApp">
+  <!-- HEADER (Clean 4-Button Standard) -->
+  <header class="top-header">
+    <div class="brand-left">
+      <div class="owl-logo" title="Gyanu AI By Rishi Sir">
+        <img src="channels4_profile (1).jpg" alt="Gyanu AI" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 120 120%22><rect width=%22120%22 height=%22120%22 rx=%2260%22 fill=%22%231e3a8a%22/><text x=%2260%22 y=%2260%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2217%22 fill=%22%23fde047%22 text-anchor=%22middle%22>Gyanu AI</text><text x=%2260%22 y=%2280%22 font-family=%22Arial%22 font-weight=%22bold%22 font-size=%2211%22 fill=%22%23ffffff%22 text-anchor=%22middle%22>By Rishi Sir</text></svg>';" />
+      </div>
+      <div class="brand-titles">
+        <h1>📘 ज्ञानू AI स्मार्ट नोट्स हब</h1>
+        <p>RBSE कक्षा 10 विज्ञान — रंगीन HD शॉर्ट नोट्स एवं 1-मिनट बोर्ड चीट-शीट</p>
+        <div class="greeting-pill" onclick="openNameModal()" title="अपना नाम बदलने के लिए टैप करें">
+          <span>👋</span>
+          <span id="studentGreeting">स्वागत है, चैंपियन! (अपना नाम लिखने के लिए टैप करें)</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-actions">
+      <a href="https://10thrbsesciencehome.vercel.app" class="action-btn home-btn">🏠 होम</a>
+      <button class="action-btn intro-trigger-btn" onclick="openIntroModal()">🎙️ सेक्शन परिचय</button>
+      <a href="https://wa.me/919251477188?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%8B%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%88%E0%A4%82%20Gyanu%20AI%20%E0%A4%AA%E0%A4%B0%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%20%E0%A4%A8%E0%A5%8B%E0%A4%9F%E0%A5%8D%E0%A4%B8%20%E0%A4%B9%E0%A4%AC%20%E0%A4%AA%E0%A4%A2%E0%A4%BC%20%E0%A4%B0%E0%A4%B9%E0%A4%BE%2F%E0%A4%B0%E0%A4%B9%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4%20%E0%A4%AE%E0%A5%87%E0%A4%B0%E0%A4%BE%20%E0%A4%AB%E0%A5%80%E0%A4%A1%E0%A4%AC%E0%A5%88%E0%A4%95%20%2F%20%E0%A4%B8%E0%A5%81%E0%A4%9D%E0%A4%BE%E0%A4%B5%20%E0%A4%B9%E0%A5%88%3A%20" target="_blank" rel="noopener noreferrer" class="action-btn feedback-btn">💬 फीडबैक</a>
+      <button class="action-btn" onclick="toggleDarkMode()" id="themeBtn">🌙 नाइट</button>
+    </div>
+  </header>
+
+  <!-- Progress Dashboard -->
+  <section class="stats-dashboard">
+    <div class="stats-top-row">
+      <div class="stat-badges">
+        <span class="stat-chip chip-total">🟢 उपलब्ध PDF नोट्स: <strong id="statLive">8</strong> अध्याय</span>
+        <span class="stat-chip chip-done">✅ पढ़ लिए: <strong id="statDone">0 / 13</strong></span>
+        <span class="stat-chip chip-rem">📊 प्रगति: <strong id="statPct">0%</strong></span>
+      </div>
+      <button class="reset-sm-btn" onclick="openResetModal()">🔄 प्रोग्रेस रीसेट</button>
+    </div>
+    <div class="progress-track">
+      <div class="progress-fill" id="progressBar"></div>
+    </div>
+  </section>
+
+  <!-- Quick Chapter Jump Dropdown -->
+  <section class="quick-select-bar">
+    <select id="chapterDropdown" class="chapter-dropdown" onchange="onDropdownChange()"></select>
+  </section>
+
+  <!-- Protected PDF.js Reader + 1-Minute Revision Cheat-Sheet -->
+  <section class="reader-grid">
+    <!-- Left: Protected In-Page PDF.js Reader -->
+    <div class="pdf-viewer-card" id="pdfViewerCard">
+      <div class="viewer-top-bar">
+        <span class="live-reader-badge" id="readerStatusBadge">📖 सुरक्षित PDF रीडर</span>
+        <span class="resume-badge" id="resumeBadge">🔖 पिछली जगह से शुरू</span>
+      </div>
+
+      <div class="viewer-title-area">
+        <div class="viewer-ch-tag" id="viewerChTag">अध्याय 1 • रसायन विज्ञान</div>
+        <h2 class="viewer-main-title" id="viewerTitle">अध्याय 1: रासायनिक अभिक्रियाएँ एवं समीकरण</h2>
+      </div>
+
+      <!-- Custom PDF.js Toolbar (No Download / No Print) -->
+      <div class="pdf-toolbar" id="pdfToolbar">
+        <div class="tb-group">
+          <button class="tb-btn" id="prevPageBtn" onclick="stepPage(-1)" title="पिछला पेज">◀</button>
+          <select id="pageSelect" class="page-select" onchange="jumpToSelectedPage()" aria-label="पेज चुनें">
+            <option value="1">पेज 1 / 1</option>
+          </select>
+          <button class="tb-btn" id="nextPageBtn" onclick="stepPage(1)" title="अगला पेज">▶</button>
+        </div>
+
+        <div class="tb-group">
+          <button class="tb-btn" id="zoomOutBtn" onclick="changeZoom(-0.15)" title="ज़ूम आउट">−</button>
+          <span class="zoom-readout" id="zoomReadout">फिट</span>
+          <button class="tb-btn" id="zoomInBtn" onclick="changeZoom(0.15)" title="ज़ूम इन">+</button>
+          <button class="tb-btn" id="fitWidthBtn" onclick="resetFitWidth()" title="स्क्रीन में फिट करें">⤢ फिट</button>
+          <button class="tb-btn accent-tb" id="fsToggleBtn" onclick="toggleFullscreenReader()" title="बड़ी स्क्रीन पर पढ़ें">⛶ बड़ी स्क्रीन</button>
+        </div>
+      </div>
+
+      <!-- Continuous Scroll Protected Canvas Viewport -->
+      <div class="pdf-viewport" id="pdfViewport" oncontextmenu="return false;">
+        <div class="pdf-pages-stack" id="pdfPagesStack"></div>
+      </div>
+
+      <div class="viewer-controls">
+        <button class="v-btn btn-nav-ch" id="prevChBtn" onclick="prevChapter()" title="पिछला अध्याय">⏮️ पिछला</button>
+        <button class="v-btn btn-mark-read" id="mainDoneBtn" onclick="markCurrentRead()">✅ पढ़ लिया टिक करें</button>
+        <button class="v-btn btn-nav-ch" id="nextChBtn" onclick="nextChapter()" title="अगला अध्याय">अगला ⏭️</button>
+        <a id="mainWaShare" href="#" target="_blank" rel="noopener noreferrer" class="v-btn btn-wa-share">📲 शेयर करें</a>
+      </div>
+    </div>
+
+    <!-- Right: 1-Minute Chapter Cheat-Sheet (Live for all 13 Chapters) -->
+    <div class="cheatsheet-card">
+      <div>
+        <div class="cs-header">
+          <h3>⚡ 1-मिनट क्विक रिवीजन (Cheat-Sheet)</h3>
+          <span class="cs-badge">🔥 बोर्ड स्पेशल</span>
+        </div>
+        <ul class="cs-list" id="csList"></ul>
+      </div>
+
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div class="cs-formula-box">
+          <div class="cs-formula-title">🧪 इस अध्याय के सबसे महत्वपूर्ण सूत्र / समीकरण:</div>
+          <div class="cs-formula-text" id="csFormula"></div>
+        </div>
+        <div class="cs-tip-strip">
+          🔒 <strong>रीडिंग टिप:</strong> नोट्स को आराम से पढ़ने के लिए ऊपर <strong>⛶ बड़ी स्क्रीन</strong> और <strong>+/− ज़ूम</strong> का उपयोग करें। आपका आखिरी पढ़ा हुआ पेज अपने-आप सेव रहता है।
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Filter & Search Controls -->
+  <section class="library-controls">
+    <div class="filter-tabs">
+      <button class="filter-tab active" onclick="filterNotes('all', this)">📚 सभी 13 अध्याय</button>
+      <button class="filter-tab" onclick="filterNotes('live', this)">🟢 उपलब्ध PDF (Ch 1–8)</button>
+      <button class="filter-tab" onclick="filterNotes('chem', this)">🧪 रसायन (Ch 1–4)</button>
+      <button class="filter-tab" onclick="filterNotes('bio', this)">🧬 जीव विज्ञान (Ch 5–8, 13)</button>
+      <button class="filter-tab" onclick="filterNotes('phy', this)">⚡ भौतिकी (Ch 9–12)</button>
+    </div>
+    <input type="text" class="search-input" id="searchInput" placeholder="🔍 अध्याय या टॉपिक खोजें..." oninput="renderBookshelf()" />
+  </section>
+
+  <!-- 13 Chapters Bookshelf Grid -->
+  <section class="bookshelf-grid" id="bookshelfGrid"></section>
+
+  <!-- Footer -->
+  <footer class="footer-card">
+    <div>
+      <h3 style="font-size:1.08rem;font-weight:800;">🦉 GYANU AI By Rishi Sir — Study Smart... Score High...</h3>
+      <p style="font-size:0.84rem;opacity:0.92;">छोटे-छोटे रंगीन नोट्स से तेज़ रिवीजन करें → वीडियो, ऑडियो, फ्लैश कार्ड्स व क्विज़ के लिए होम पेज पर जाएँ!</p>
+    </div>
+    <a href="https://wa.me/919251477188?text=%E0%A4%A8%E0%A4%AE%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A5%87%20%E0%A4%8B%E0%A4%B7%E0%A4%BF%20%E0%A4%B8%E0%A4%B0!%20%E0%A4%AE%E0%A5%88%E0%A4%82%20Gyanu%20AI%20%E0%A4%AA%E0%A4%B0%20RBSE%20%E0%A4%95%E0%A4%95%E0%A5%8D%E0%A4%B7%E0%A4%BE%2010%20%E0%A4%B5%E0%A4%BF%E0%A4%9C%E0%A5%8D%E0%A4%9E%E0%A4%BE%E0%A4%A8%20%E0%A4%B8%E0%A5%8D%E0%A4%AE%E0%A4%BE%E0%A4%B0%E0%A5%8D%E0%A4%9F%20%E0%A4%A8%E0%A5%8B%E0%A4%9F%E0%A5%8D%E0%A4%B8%20%E0%A4%B9%E0%A4%AC%20%E0%A4%AA%E0%A4%A2%E0%A4%BC%20%E0%A4%B0%E0%A4%B9%E0%A4%BE%2F%E0%A4%B0%E0%A4%B9%E0%A5%80%20%E0%A4%B9%E0%A5%82%E0%A4%81%E0%A5%A4" target="_blank" rel="noopener noreferrer" class="wa-btn">
+      💬 फीडबैक / अन्य विषय माँगें: 9251477188
+    </a>
+  </footer>
+
+  <!-- MANDATORY COPYRIGHT NOTICE -->
+  <div class="copyright-strip">
+    © 2026 Gyanu AI by Rishi Sir. All Rights Reserved.
+  </div>
+</div>
+
+<!-- SMART RESET MODAL -->
+<div class="modal-backdrop" id="resetModal" onclick="if(event.target===this) closeResetModal()">
+  <div class="modal-box compact-box">
+    <h3 style="font-size:1.18rem;font-weight:800;color:var(--primary-mid);">🔄 रीडिंग प्रोग्रेस रीसेट</h3>
+    <p style="font-size:0.84rem;color:var(--text-muted);margin-top:6px;">चुनें कि आप किस हिस्से की रीडिंग प्रोग्रेस रीसेट करना चाहते हैं:</p>
+    <button class="reset-option-btn warn" id="resetChBtn" onclick="confirmReset('chapter')">📌 केवल वर्तमान अध्याय रीसेट करें</button>
+    <button class="reset-option-btn danger" onclick="confirmReset('all')">🗑️ सभी अध्यायों की प्रोग्रेस रीसेट करें</button>
+    <button class="reset-option-btn" onclick="closeResetModal()">रद्द करें (Cancel)</button>
+  </div>
+</div>
+
+<!-- STUDENT NAME MODAL -->
+<div class="modal-backdrop" id="nameModal" onclick="if(event.target===this) closeNameModal()">
+  <div class="modal-box compact-box">
+    <h3 style="font-size:1.22rem;font-weight:800;color:var(--primary-mid);">🦉 ज्ञानू AI में आपका स्वागत है!</h3>
+    <p style="font-size:0.84rem;color:var(--text-muted);margin-top:6px;">अपने कक्षा 10 विज्ञान स्टडी ट्रैकर के लिए अपना पहला नाम लिखें:</p>
+    <input type="text" id="studentNameInput" class="modal-input" placeholder="जैसे: आरव, पूजा, राहुल..." maxlength="25" />
+    <div style="display:flex;gap:8px;">
+      <button class="reset-option-btn" onclick="closeNameModal()" style="margin-top:0;">छोड़ें</button>
+      <button class="audio-cta" onclick="saveStudentName()" style="padding:10px;">नाम सेव करें ✨</button>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION INTRO MODAL -->
+<div class="modal-backdrop" id="introModal" onclick="if(event.target===this) closeIntroModal()">
+  <div class="modal-box">
+    <div class="modal-header">
+      <h2>🎙️ स्मार्ट नोट्स हब — परिचय</h2>
+      <button class="close-x" onclick="closeIntroModal()">✕</button>
+    </div>
+
+    <div class="intro-script-box">
+      <p><strong>नमस्ते विद्यार्थियों!</strong> <strong>GYANU AI by Rishi Sir</strong> के <strong>RBSE कक्षा 10 विज्ञान — स्मार्ट नोट्स हब</strong> में आपका स्वागत है।</p>
+      <p style="margin-top:8px;">यहाँ आपकी बोर्ड परीक्षा के तेज़ और सटीक रिवीजन के लिए रंगीन HD शॉर्ट नोट्स सुरक्षित इन-पेज रीडर में दिए गए हैं — साथ में हर अध्याय की <strong>⚡ 1-मिनट क्विक रिवीजन चीट-शीट</strong> और महत्वपूर्ण सूत्र भी मौजूद हैं।</p>
+      <p style="margin-top:8px;"><strong>इस नोट्स हब का सबसे अच्छा उपयोग कैसे करें?</strong></p>
+      <ol>
+        <li>ऊपर दिए गए ड्रॉपडाउन या नीचे के कार्ड से अपना अध्याय चुनें और सीधे स्क्रीन पर पढ़ें।</li>
+        <li>आराम से पढ़ने के लिए <strong>⛶ बड़ी स्क्रीन</strong>, <strong>+ / − ज़ूम</strong> और <strong>पेज जंप</strong> बटन का उपयोग करें।</li>
+        <li>आप जहाँ पढ़ना छोड़ते हैं, यह रीडर वही <strong>अध्याय और पेज नंबर</strong> अपने-आप याद रखता है!</li>
+        <li>जिन अध्यायों के PDF अभी तैयार हो रहे हैं (अध्याय 9–13), उनके लिए दाईं ओर की <strong>1-मिनट चीट-शीट</strong> और हमारे <strong>वीडियो, ऑडियो व क्विज़</strong> से तुरंत पढ़ाई जारी रखें।</li>
+      </ol>
+      <div class="intro-wa-note">
+        💬 <strong>विशेष सूचना:</strong> अगर आपको गणित (Maths), सामाजिक विज्ञान (SST) या किसी अन्य विषय के लिए भी ऐसा ही स्मार्ट स्टडी पोर्टल चाहिए, या आप अपना सुझाव भेजना चाहते हैं, तो ऊपर दिए गए हरे <strong>💬 फीडबैक</strong> बटन से सीधे <strong>ऋषि सर</strong> को WhatsApp पर जुड़ें। <strong>आपकी बोर्ड परीक्षा के लिए ढेरों शुभकामनाएँ!</strong>
+      </div>
+    </div>
+
+    <div class="modal-audio-controls">
+      <button class="audio-cta" id="playIntroBtn" onclick="playIntroAudio()">🔊 परिचय सुनें (Audio Guide)</button>
+      <button class="audio-cta stop" onclick="stopIntroAudio()">⏹ रोकें</button>
+    </div>
+  </div>
+</div>
+
+<!-- IN-PAGE TOAST -->
+<div class="toast-box" id="toastBox" role="status" aria-live="polite"></div>
+
+<!-- Optional custom MP3 voiceover (place intro_notes.mp3 in same folder to override browser TTS) -->
+<audio id="customIntroAudio" src="intro_notes.mp3" preload="none"></audio>
+
+<script>
+  /* ================= 1. DOMAIN LOCK SECURITY ================= */
+  (function enforceDomainLock() {
+    const allowedDomains = [
+      '10thrbsesciencenotes.vercel.app',
+      'www.10thrbsesciencenotes.vercel.app',
+      'localhost',
+      '127.0.0.1'
+    ];
+    const currentHost = window.location.hostname.toLowerCase();
+    if (!allowedDomains.includes(currentHost)) {
+      document.body.innerHTML = `
+        <div class="lock-screen">
+          <div class="lock-card">
+            <h1>🔒 Unauthorized Copy Detected</h1>
+            <p>This educational web application is protected and authorized to run only on the official <strong>GYANU AI by Rishi Sir</strong> portal (<strong>10thrbsesciencenotes.vercel.app</strong>).</p>
+            <p style="font-size:0.82rem;color:#94a3b8;margin-top:16px;">© 2026 Gyanu AI by Rishi Sir. All Rights Reserved.</p>
+          </div>
+        </div>
+      `;
+      throw new Error('Unauthorized Domain');
+    }
+  })();
+
+  /* ================= 2. ANTI-COPY & ANTI-PRINT PROTECTION ================= */
+  document.addEventListener('contextmenu', e => e.preventDefault());
+  document.addEventListener('keydown', e => {
+    if (
+      e.key === 'F12' ||
+      (e.ctrlKey && e.shiftKey && ['I', 'J', 'C'].includes(e.key.toUpperCase())) ||
+      (e.ctrlKey && ['U', 'S', 'C', 'P'].includes(e.key.toUpperCase()))
+    ) {
+      e.preventDefault();
+    }
+  });
+
+  if (window.pdfjsLib) {
+    pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
+  }
+
+  /* =========================================================================
+     📌 RBSE CLASS 10 SCIENCE NOTES DATA
+     अभी अध्याय 1 से 8 (ch1.pdf से ch8.pdf) LIVE हैं।
+     जब आप ch9.pdf से ch13.pdf GitHub पर अपलोड करें, तो नीचे उन अध्यायों के लिए
+     बस "ready": false को बदलकर "ready": true और badgeText अपडेट कर दें!
+     ========================================================================= */
+  const notesData = [
+  {
+    "ch": 1,
+    "cat": "chem",
+    "catLabel": "🧪 रसायन विज्ञान",
+    "title": "अध्याय 1: रासायनिक अभिक्रियाएँ एवं समीकरण",
+    "ready": true,
+    "file": "ch1.pdf",
+    "badgeText": "🎨 रंगीन HD शॉर्ट नोट्स",
+    "summary": "रासायनिक परिवर्तन, संतुलित समीकरण, संयोजन, वियोजन, विस्थापन, द्विविस्थापन, रेडॉक्स, संक्षारण व विकृतगंधिता।",
+    "points": [
+      "अभिक्रिया के 4 संकेत: अवस्था परिवर्तन, रंग परिवर्तन, गैस का उत्सर्जन और तापमान में परिवर्तन।",
+      "संयोजन (CaO + H₂O), वियोजन (ऊष्मीय, वैद्युत, प्रकाशीय - 2AgCl), विस्थापन व द्विविस्थापन (अवक्षेपण)।",
+      "उपचयन (O₂ का जुड़ना) व अपचयन (O₂ का हटना) = रेडॉक्स अभिक्रिया; संक्षारण व विकृतगंधिता (N₂ गैस)।"
+    ],
+    "formula": "2Mg + O₂ → 2MgO | CaO + H₂O → Ca(OH)₂ + ऊष्मा | BaCl₂ + Na₂SO₄ → BaSO₄↓ (श्वेत अवक्षेप) + 2NaCl"
+  },
+  {
+    "ch": 2,
+    "cat": "chem",
+    "catLabel": "🧪 रसायन विज्ञान",
+    "title": "अध्याय 2: अम्ल, क्षारक एवं लवण",
+    "ready": true,
+    "file": "ch2.pdf",
+    "badgeText": "🎨 रंगीन HD शॉर्ट नोट्स",
+    "summary": "प्राकृतिक व संश्लेषित सूचक, अम्ल-क्षारक रासायनिक गुण, pH स्केल और 5 प्रमुख लवण (POP, बेकिंग व धोने का सोडा)।",
+    "points": [
+      "अम्ल नीले लिटमस को लाल और क्षारक लाल को नीला करते हैं; गंधीय सूचक: प्याज, वैनिला व लौंग का तेल।",
+      "धातु + अम्ल → लवण + H₂ गैस (पॉप ध्वनि); उदासीनीकरण: अम्ल + क्षारक → लवण + जल।",
+      "महत्वपूर्ण लवण: विरंजक चूर्ण, बेकिंग सोडा, धोने का सोडा और प्लास्टर ऑफ पेरिस (POP)।"
+    ],
+    "formula": "विरंजक चूर्ण: CaOCl₂ | बेकिंग सोडा: NaHCO₃ | धोने का सोडा: Na₂CO₃·10H₂O | POP: CaSO₄·½H₂O"
+  },
+  {
+    "ch": 3,
+    "cat": "chem",
+    "catLabel": "🧪 रसायन विज्ञान",
+    "title": "अध्याय 3: धातु एवं अधातु",
+    "ready": true,
+    "file": "ch3.pdf",
+    "badgeText": "🎨 रंगीन HD शॉर्ट नोट्स",
+    "summary": "आघातवर्ध्यता, तन्यता, अपवाद, उभयधर्मी ऑक्साइड, सक्रियता श्रेणी, आयनिक यौगिक, भर्जन-निस्तापन व थर्मिट अभिक्रिया।",
+    "points": [
+      "अपवाद: पारा (Hg) द्रव धातु; ब्रोमीन (Br) द्रव अधातु; सोडियम/पोटैशियम चाकू से कटने वाली धातुएँ; ग्रेफाइट विद्युत सुचालक।",
+      "उभयधर्मी ऑक्साइड (Al₂O₃ तथा ZnO) अम्ल व क्षारक दोनों से क्रिया कर लवण व जल बनाते हैं।",
+      "भर्जन (सल्फाइड अयस्क को वायु में गर्म करना) व निस्तापन (कार्बोनेट अयस्क को सीमित वायु में गर्म करना)।"
+    ],
+    "formula": "थर्मिट अभिक्रिया (रेलवे ट्रैक जोड़ना): Fe₂O₃(s) + 2Al(s) → 2Fe(l) + Al₂O₃(s) + ऊष्मा"
+  },
+  {
+    "ch": 4,
+    "cat": "chem",
+    "catLabel": "🧪 रसायन विज्ञान",
+    "title": "अध्याय 4: कार्बन एवं उसके यौगिक",
+    "ready": true,
+    "file": "ch4.pdf",
+    "badgeText": "🎨 रंगीन HD शॉर्ट नोट्स",
+    "summary": "सहसंयोजी आबंध, शृंखलन, चतुःसंयोजकता, संतृप्त व असंतृप्त हाइड्रोकार्बन, प्रकार्यात्मक समूह, एस्टरीकरण व मिसेल।",
+    "points": [
+      "कार्बन की सर्वतोमुखी प्रकृति के 2 कारण: शृंखलन (Catenation) तथा चतुःसंयोजकता (Tetravalency = 4)।",
+      "समजातीय श्रेणी में दो क्रमागत सदस्यों के बीच -CH₂- इकाई और 14 u परमाणु द्रव्यमान का अंतर होता है।",
+      "एस्टरीकरण (मीठी फलों जैसी गंध), साबुनीकरण, हाइड्रोजनीकरण (Ni उत्प्रेरक) और साबुन की मिसेल संरचना।"
+    ],
+    "formula": "एल्केन: CₙH₂ₙ₊₂ | एल्कीन: CₙH₂ₙ | एल्काइन: CₙH₂ₙ₋₂ | CH₃COOH + C₂H₅OH → CH₃COOC₂H₅ + H₂O"
+  },
+  {
+    "ch": 5,
+    "cat": "bio",
+    "catLabel": "🧬 जीव विज्ञान",
+    "title": "अध्याय 5: जैव प्रक्रम",
+    "ready": true,
+    "file": "ch5.pdf",
+    "badgeText": "🎨 रंगीन HD शॉर्ट नोट्स",
+    "summary": "पोषण, प्रकाश-संश्लेषण, मानव पाचन तंत्र, श्वसन के 3 पथ, मानव हृदय में दोहरा परिसंचरण एवं वृक्काणु (नेफ्रॉन)।",
+    "points": [
+      "आमाशय में HCl पेप्सिन को सक्रिय करता है; क्षुद्रांत्र के दीर्घरोम (Villi) अवशोषण का पृष्ठीय क्षेत्रफल बढ़ाते हैं।",
+      "ग्लूकोज विखंडन: यीस्ट में किण्वन (एथेनॉल+CO₂), पेशी कोशिका में (लैक्टिक अम्ल), माइटोकॉन्ड्रिया में (CO₂+H₂O+38 ATP)।",
+      "जाइलम जल का एकदिशीय वहन और फ्लोएम भोजन का द्विदिशीय स्थानांतरण करता है; नेफ्रॉन वृक्क की निस्यंदन इकाई है।"
+    ],
+    "formula": "प्रकाश-संश्लेषण: 6CO₂ + 12H₂O (सूर्य का प्रकाश / क्लोरोफिल) → C₆H₁₂O₆ + 6O₂ + 6H₂O"
+  },
+  {
+    "ch": 6,
+    "cat": "bio",
+    "catLabel": "🧬 जीव विज्ञान",
+    "title": "अध्याय 6: नियंत्रण एवं समन्वय",
+    "ready": true,
+    "file": "ch6.pdf",
+    "badgeText": "🎨 रंगीन HD शॉर्ट नोट्स",
+    "summary": "न्यूरॉन संरचना, सिनेप्स, प्रतिवर्ती चाप, मानव मस्तिष्क के भाग, पादप हॉर्मोन व अंतःस्रावी ग्रंथियाँ।",
+    "points": [
+      "प्रतिवर्ती क्रिया का नियंत्रण मेरुरज्जु (Spinal cord) द्वारा होता है; दो न्यूरॉन के मध्य रिक्त स्थान को सिनेप्स कहते हैं।",
+      "अग्रमस्तिष्क सोचने का मुख्य भाग है; पश्चमस्तिष्क का अनुमस्तिष्क (Cerebellum) शरीर का संतुलन बनाए रखता है।",
+      "पादप हॉर्मोन: ऑक्सिन (कोशिका लंबाई), जिब्बरेलिन (तने की वृद्धि), साइटोकाइनिन (कोशिका विभाजन), ABA (वृद्धि संदमन)।"
+    ],
+    "formula": "थायरॉइड: थायरॉक्सिन (आयोडीन) | अग्न्याशय: इंसुलिन (शर्करा नियंत्रण) | अधिवृक्क: एड्रीनलीन (लड़ो या भागो)"
+  },
+  {
+    "ch": 7,
+    "cat": "bio",
+    "catLabel": "🧬 जीव विज्ञान",
+    "title": "अध्याय 7: जीव जनन कैसे करते हैं?",
+    "ready": true,
+    "file": "ch7.pdf",
+    "badgeText": "🎨 रंगीन HD शॉर्ट नोट्स",
+    "summary": "DNA प्रतिकृति, अलैंगिक जनन की 6 विधियाँ, पुष्प में लैंगिक जनन, नर व मादा जनन तंत्र तथा प्लेसेंटा।",
+    "points": [
+      "अलैंगिक जनन: द्विखंडन (अमीबा), बहुखंडन (प्लैज्मोडियम), मुकुलन (यीस्ट, हाइड्रा), पुनरुद्भवन (प्लेनेरिया), कायिक प्रवर्धन।",
+      "परागण के बाद निषेचन से युग्मनज (Zygote) बनता है; बीजांड से बीज तथा अंडाशय से फल विकसित होता है।",
+      "माँ के रुधिर से भ्रूण को पोषण प्लेसेंटा (अपरा) नामक तश्तरीनुमा संरचना द्वारा प्राप्त होता है।"
+    ],
+    "formula": "पुंकेसर (नर भाग) = परागकोश + तंतु | स्त्रीकेसर (मादा भाग) = वर्तिकाग्र + वर्तिका + अंडाशय"
+  },
+  {
+    "ch": 8,
+    "cat": "bio",
+    "catLabel": "🧬 जीव विज्ञान",
+    "title": "अध्याय 8: आनुवंशिकता",
+    "ready": true,
+    "file": "ch8.pdf",
+    "badgeText": "🎨 रंगीन HD शॉर्ट नोट्स",
+    "summary": "विभिन्नताओं का संचयन, ग्रेगर जॉन मेंडल के मटर प्रयोग, प्रभाविता व स्वतंत्र अपव्यूहन नियम तथा मानव में लिंग निर्धारण।",
+    "points": [
+      "ग्रेगर जॉन मेंडल (आनुवंशिकी के जनक) ने मटर (Pisum sativum) के 7 जोड़ी विपर्यासी लक्षणों पर प्रयोग किए।",
+      "एकसंकर क्रॉस (TT × tt) में F₁ में सभी लंबे (Tt) और F₂ पीढ़ी में 3:1 का लक्षण अनुपात प्राप्त होता है।",
+      "मानव में 23 जोड़े गुणसूत्र होते हैं; पिता से X मिलने पर लड़की (XX) और Y मिलने पर लड़का (XY) होता है।"
+    ],
+    "formula": "एकसंकर F₂ जीनप्रारूप = 1:2:1 (TT:Tt:tt) | द्विसंकर F₂ लक्षण अनुपात = 9:3:3:1"
+  },
+  {
+    "ch": 9,
+    "cat": "phy",
+    "catLabel": "⚡ भौतिक विज्ञान",
+    "title": "अध्याय 9: प्रकाश – परावर्तन तथा अपवर्तन",
+    "ready": false,
+    "file": "ch9.pdf",
+    "badgeText": "⏳ जल्द आ रहा है",
+    "summary": "गोलीय दर्पण व लेंस से प्रतिबिंब निर्माण, स्नेल का नियम, अपवर्तनांक, दर्पण-लेंस सूत्र व लेंस क्षमता (डाइऑप्टर)।",
+    "points": [
+      "वाहनों के पश्च-दृश्य (Rear-view) में उत्तल दर्पण लगता है क्योंकि यह सदैव सीधा व विस्तृत दृष्टि-क्षेत्र वाला प्रतिबिंब बनाता है।",
+      "अवतल दर्पण का उपयोग: टॉर्च, सर्चलाइट, वाहनों की हेडलाइट, दंत चिकित्सक और सौर भट्ठियों में।",
+      "हीरे का अपवर्तनांक सर्वाधिक (2.42) होता है; 1 डाइऑप्टर उस लेंस की क्षमता है जिसकी फोकस दूरी 1 मीटर हो।"
+    ],
+    "formula": "दर्पण सूत्र: 1/v + 1/u = 1/f | लेंस सूत्र: 1/v - 1/u = 1/f | क्षमता P = 1/f (m में) | n = sin i / sin r"
+  },
+  {
+    "ch": 10,
+    "cat": "phy",
+    "catLabel": "⚡ भौतिक विज्ञान",
+    "title": "अध्याय 10: मानव नेत्र तथा रंग-बिरंगा संसार",
+    "ready": false,
+    "file": "ch10.pdf",
+    "badgeText": "⏳ जल्द आ रहा है",
+    "summary": "मानव नेत्र व समंजन क्षमता, निकट व दूर दृष्टि दोष, प्रिज्म से वर्ण-विक्षेपण, इंद्रधनुष, तारों का टिमटिमाना व प्रकीर्णन।",
+    "points": [
+      "सामान्य नेत्र के लिए स्पष्ट दर्शन की अल्पतम दूरी (निकट बिंदु) 25 cm तथा दूर बिंदु अनंत (∞) होता है।",
+      "निकट-दृष्टि दोष के निवारण हेतु अवतल लेंस और दीर्घ-दृष्टि दोष के निवारण हेतु उत्तल लेंस प्रयुक्त होता है।",
+      "तारों का टिमटिमाना वायुमंडलीय अपवर्तन के कारण तथा स्वच्छ आकाश का नीला रंग प्रकाश के प्रकीर्णन के कारण होता है।"
+    ],
+    "formula": "प्रिज्म वर्ण-विक्षेपण क्रम: VIBGYOR (बैंगनी का विचलन सर्वाधिक, लाल का विचलन न्यूनतम)"
+  },
+  {
+    "ch": 11,
+    "cat": "phy",
+    "catLabel": "⚡ भौतिक विज्ञान",
+    "title": "अध्याय 11: विद्युत",
+    "ready": false,
+    "file": "ch11.pdf",
+    "badgeText": "⏳ जल्द आ रहा है",
+    "summary": "विद्युत धारा, विभवांतर, ओम का नियम, प्रतिरोधकता, श्रेणीक्रम व पार्श्वक्रम संयोजन, जूल का तापन नियम व विद्युत शक्ति।",
+    "points": [
+      "चालक का प्रतिरोध लंबाई के अनुक्रमानुपाती (R ∝ l) तथा अनुप्रस्थ काट क्षेत्रफल के व्युत्क्रमानुपाती (R ∝ 1/A) होता है।",
+      "घरेलू परिपथों में उपकरणों को पार्श्वक्रम (समानांतर क्रम) में जोड़ा जाता है ताकि सबको 220V समान वोल्टता मिले।",
+      "जूल का तापन नियम: H = I²Rt; बल्ब के तंतु टंगस्टन (गलनांक 3380°C) के तथा तापन अवयव नाइक्रोम के बनते हैं।"
+    ],
+    "formula": "V = IR | Rₛ = R₁ + R₂ + R₃ | 1/Rₚ = 1/R₁ + 1/R₂ | H = I²Rt | P = VI | 1 kWh = 3.6 × 10⁶ J"
+  },
+  {
+    "ch": 12,
+    "cat": "phy",
+    "catLabel": "⚡ भौतिक विज्ञान",
+    "title": "अध्याय 12: विद्युत धारा के चुंबकीय प्रभाव",
+    "ready": false,
+    "file": "ch12.pdf",
+    "badgeText": "⏳ जल्द आ रहा है",
+    "summary": "चुंबकीय क्षेत्र रेखाएँ, दक्षिण-हस्त अंगुष्ठ नियम, परिनालिका (Solenoid), फ्लेमिंग का वामहस्त नियम, लघुपथन व भूसंपर्क तार।",
+    "points": [
+      "चुंबकीय क्षेत्र रेखाएँ बंद वक्र होती हैं और दो क्षेत्र रेखाएँ कभी एक-दूसरे को प्रतिच्छेद नहीं करतीं।",
+      "परिनालिका के भीतर चुंबकीय क्षेत्र सभी बिंदुओं पर एकसमान होता है; इसका उपयोग नर्म लोहे से विद्युत चुंबक बनाने में होता है।",
+      "भूसंपर्क तार (हरा तार) धातु के आवरण वाले साधित्रों से विद्युत झटके से सुरक्षा करता है।"
+    ],
+    "formula": "फ्लेमिंग का वामहस्त नियम: तर्जनी = चुंबकीय क्षेत्र (B), मध्यमा = धारा (I), अंगूठा = बल/गति (F)"
+  },
+  {
+    "ch": 13,
+    "cat": "bio",
+    "catLabel": "🧬 जीव विज्ञान (पर्यावरण)",
+    "title": "अध्याय 13: हमारा पर्यावरण",
+    "ready": false,
+    "file": "ch13.pdf",
+    "badgeText": "⏳ जल्द आ रहा है",
+    "summary": "पारितंत्र, आहार श्रृंखला व पोषी स्तर, 10% ऊर्जा प्रवाह नियम, जैव आवर्धन, ओज़ोन परत अपक्षय व कचरा प्रबंधन।",
+    "points": [
+      "आहार श्रृंखला में एक पोषी स्तर से अगले पोषी स्तर में केवल 10% ऊर्जा का स्थानांतरण होता है (लिंडमान का 10% नियम)।",
+      "अजैव-निम्नीकरणीय रसायनों (जैसे DDT) का प्रत्येक पोषी स्तर पर संचयन जैव आवर्धन (Biological Magnification) कहलाता है।",
+      "समताप मंडल में ओज़ोन परत (O₃) सूर्य की हानिकारक पराबैंगनी (UV) विकिरणों से पृथ्वी की रक्षा करती है; CFCs इसे क्षति पहुँचाते हैं।"
+    ],
+    "formula": "आहार श्रृंखला: उत्पादक (घास) → प्राथमिक उपभोक्ता (टिड्डा) → द्वितीयक (मेंढक) → तृतीयक (साँप)"
+  }
+];
+
+  const INTRO_SCRIPT_TEXT = "नमस्ते विद्यार्थियों! ज्ञानू एआई बाय ऋषि सर के आरबीएसई कक्षा 10 विज्ञान स्मार्ट नोट्स हब में आपका स्वागत है। यहाँ आपकी बोर्ड परीक्षा के तेज़ और सटीक रिवीजन के लिए रंगीन एचडी शॉर्ट नोट्स सुरक्षित रीडर में दिए गए हैं, साथ ही हर अध्याय की एक मिनट क्विक रिवीजन चीट-शीट और महत्वपूर्ण सूत्र भी उपलब्ध हैं। आराम से पढ़ने के लिए बड़ी स्क्रीन, ज़ूम और पेज जंप बटन का उपयोग करें। आपका आखिरी पढ़ा हुआ अध्याय और पेज अपने-आप याद रहता है। अध्याय 9 से 13 के पीडीएफ नोट्स जल्द जुड़ेंगे, तब तक आप उनकी एक मिनट चीट-शीट तथा हमारे वीडियो, ऑडियो और क्विज़ पोर्टल से पढ़ाई जारी रख सकते हैं। किसी भी सुझाव या अन्य विषय के लिए ऊपर दिए गए फीडबैक बटन से सीधे ऋषि सर को व्हाट्सऐप पर जुड़ें। आपकी बोर्ड परीक्षा के लिए ढेरों शुभकामनाएँ!";
+
+  /* Shared & Local Storage Keys (Synced across all RBSE 10th Portals) */
+  const KEY_READ = 'gyanu_sci10_notes_read';
+  const KEY_LAST_CH = 'gyanu_sci10_notes_last_ch_v1';
+  const KEY_PAGE_MAP = 'gyanu_sci10_notes_page_map_v1';
+  const KEY_DARK = 'gyanu_rbse10_dark_v1';
+  const KEY_NAME = 'gyanu_rbse10_student_name_v1';
+
+  function safeSetStorage(key, val) {
+    try { localStorage.setItem(key, val); } catch (e) {}
+  }
+
+  function safeGetStorage(key) {
+    try { return localStorage.getItem(key); } catch (e) { return null; }
+  }
+
+  function safeRemoveStorage(key) {
+    try { localStorage.removeItem(key); } catch (e) {}
+  }
+
+  let readChapters = [];
+  let savedPageMap = {};
+  try {
+    const p1 = JSON.parse(safeGetStorage(KEY_READ) || '[]');
+    if (Array.isArray(p1)) readChapters = p1;
+  } catch (e) { readChapters = []; }
+
+  try {
+    const p2 = JSON.parse(safeGetStorage(KEY_PAGE_MAP) || '{}');
+    if (p2 && typeof p2 === 'object') savedPageMap = p2;
+  } catch (e) { savedPageMap = {}; }
+
+  /* PDF Reader State */
+  let currentCh = 1;
+  let currentFilter = 'all';
+  let currentPdfDoc = null;
+  let currentTotalPages = 0;
+  let currentVisiblePage = 1;
+  let isFitWidth = true;
+  let userZoomFactor = 1.0; // Multiplier on fit-to-width scale
+  let baseFitScale = 1.0;
+  let activeRenderToken = 0;
+  let renderObserver = null;
+  let pageTrackObserver = null;
+  let renderedPagesSet = new Set();
+  let renderingPagesSet = new Set();
+  let isFullscreen = false;
+  let toastTimer = null;
+  let resizeTimer = null;
+
+  const pdfViewport = document.getElementById('pdfViewport');
+  const pdfPagesStack = document.getElementById('pdfPagesStack');
+  const pageSelect = document.getElementById('pageSelect');
+  const zoomReadout = document.getElementById('zoomReadout');
+  const resumeBadge = document.getElementById('resumeBadge');
+
+  /* ================= 3. INITIALIZE ================= */
+  function initLibrary() {
+    if (safeGetStorage(KEY_DARK) === 'true') {
+      document.body.classList.add('dark-mode');
+      document.getElementById('themeBtn').innerHTML = '☀️ लाइट';
+    }
+    const savedName = safeGetStorage(KEY_NAME);
+    if (savedName) {
+      document.getElementById('studentGreeting').textContent = `स्वागत है, ${savedName}! आज किस अध्याय के नोट्स पढ़ें?`;
+    }
+
+    const lastCh = parseInt(safeGetStorage(KEY_LAST_CH) || '1', 10);
+    const startCh = (lastCh >= 1 && lastCh <= 13) ? lastCh : 1;
+
+    populateDropdown();
+    updateStats();
+    openChapterInViewer(startCh, false);
+    renderBookshelf();
+  }
+
+  function populateDropdown() {
+    const sel = document.getElementById('chapterDropdown');
+    sel.innerHTML = notesData.map(item => {
+      const icon = item.ready ? (readChapters.includes(item.ch) ? '✅' : '🟢') : '⏳';
+      const suffix = item.ready ? 'HD नोट्स उपलब्ध' : 'जल्द आ रहा है (चीट-शीट उपलब्ध)';
+      return `<option value="${item.ch}">${icon} ${item.title} — ${suffix}</option>`;
+    }).join('');
+    sel.value = currentCh;
+  }
+
+  function onDropdownChange() {
+    const chNum = parseInt(document.getElementById('chapterDropdown').value, 10);
+    openChapterInViewer(chNum, false);
+  }
+
+  /* ================= 4. PDF.JS CONTINUOUS-SCROLL CANVAS ENGINE ================= */
+  function clearObservers() {
+    if (renderObserver) { renderObserver.disconnect(); renderObserver = null; }
+    if (pageTrackObserver) { pageTrackObserver.disconnect(); pageTrackObserver = null; }
+    renderedPagesSet.clear();
+    renderingPagesSet.clear();
+  }
+
+  function setToolbarEnabled(enabled) {
+    document.getElementById('prevPageBtn').disabled = !enabled;
+    document.getElementById('nextPageBtn').disabled = !enabled;
+    document.getElementById('pageSelect').disabled = !enabled;
+    document.getElementById('zoomOutBtn').disabled = !enabled;
+    document.getElementById('zoomInBtn').disabled = !enabled;
+    document.getElementById('fitWidthBtn').disabled = !enabled;
+  }
+
+  function openChapterInViewer(chNum, scrollToTop = true) {
+    stopIntroAudio();
+    const item = notesData.find(x => x.ch === chNum);
+    if (!item) return;
+
+    currentCh = chNum;
+    safeSetStorage(KEY_LAST_CH, String(chNum));
+    document.getElementById('chapterDropdown').value = chNum;
+
+    document.getElementById('prevChBtn').disabled = (chNum <= 1);
+    document.getElementById('nextChBtn').disabled = (chNum >= notesData.length);
+
+    document.getElementById('viewerChTag').textContent = `अध्याय ${item.ch} • ${item.catLabel} • ${item.badgeText}`;
+    document.getElementById('viewerTitle').textContent = item.title;
+    document.getElementById('readerStatusBadge').textContent = item.ready ? '📖 सुरक्षित PDF रीडर' : '⏳ जल्द आ रहा है';
+    resumeBadge.style.display = 'none';
+
+    // Always populate 1-Minute Revision Cheat-Sheet (even for Ch 9–13)
+    document.getElementById('csList').innerHTML = item.points.map(p => `<li>${p}</li>`).join('');
+    document.getElementById('csFormula').textContent = item.formula;
+
+    // Branded WhatsApp Share (Official Portal Only — Zero Direct File Exposure)
+    const shareTxt = `📘 *GYANU AI By Rishi Sir* — RBSE कक्षा 10 विज्ञान स्मार्ट नोट्स हब\n*${item.title}*\n\nरंगीन HD शॉर्ट नोट्स व 1-मिनट चीट-शीट पढ़ें:\nhttps://10thrbsesciencenotes.vercel.app\n\nसंपूर्ण स्टडी पोर्टल:\nhttps://10thrbsesciencehome.vercel.app`;
+    document.getElementById('mainWaShare').href = `https://wa.me/?text=${encodeURIComponent(shareTxt)}`;
+
+    updateMainDoneBtn();
+    renderBookshelf();
+
+    if (scrollToTop && !isFullscreen) {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Load PDF or render Coming Soon view
+    clearObservers();
+    currentPdfDoc = null;
+    currentTotalPages = 0;
+    currentVisiblePage = 1;
+    activeRenderToken++;
+    const myToken = activeRenderToken;
+
+    if (!item.ready) {
+      setToolbarEnabled(false);
+      pageSelect.innerHTML = `<option value="1">जल्द आ रहा है</option>`;
+      zoomReadout.textContent = '—';
+      renderComingSoonState(item);
+      return;
+    }
+
+    loadProtectedPdf(item, myToken);
+  }
+
+  function renderComingSoonState(item) {
+    const waReq = encodeURIComponent(`नमस्ते ऋषि सर! कृपया RBSE कक्षा 10 विज्ञान के ${item.title} के रंगीन PDF नोट्स तैयार होने पर अपडेट दें।`);
+    pdfPagesStack.innerHTML = `
+      <div class="viewport-state-card">
+        <div class="soon-icon-circle">⏳</div>
+        <span class="soon-pill">⏳ रंगीन HD नोट्स जल्द आ रहे हैं (Coming Soon)</span>
+        <h3 style="font-size:1.14rem;font-weight:800;color:#ffffff;max-width:440px;">${item.title}</h3>
+        <p style="font-size:0.88rem;color:#cbd5e1;max-width:460px;line-height:1.55;">
+          ऋषि सर द्वारा इस अध्याय के रंगीन HD शॉर्ट नोट्स तैयार किए जा रहे हैं और बहुत जल्द यहाँ जुड़ जाएँगे! तब तक आप दाईं ओर दी गई <strong>⚡ 1-मिनट चीट-शीट</strong> पढ़ें या इन पोर्टल्स से इस पाठ की तैयारी करें:
+        </p>
+        <div class="soon-alt-grid">
+          <a href="https://10thrbsesciencevideo.vercel.app" class="soon-alt-link">🎥 वीडियो लेक्चर देखें</a>
+          <a href="https://10thrbsescienceaudio.vercel.app" class="soon-alt-link">🎧 ऑडियो पॉडकास्ट सुनें</a>
+          <a href="https://10thrbsesciencefcards.vercel.app" class="soon-alt-link">🃏 3D फ्लैश कार्ड्स व PYQ</a>
+          <a href="https://10thrbsesciencequiz.vercel.app" class="soon-alt-link">🎯 स्मार्ट क्विज़ एरीना</a>
+        </div>
+        <a href="https://wa.me/919251477188?text=${waReq}" target="_blank" rel="noopener noreferrer" class="soon-wa-cta">
+          📲 WhatsApp पर अपडेट माँगें
+        </a>
+      </div>
+    `;
+    pdfViewport.scrollTop = 0;
+  }
+
+  async function loadProtectedPdf(item, token) {
+    setToolbarEnabled(false);
+    pageSelect.innerHTML = `<option value="1">लोड हो रहा...</option>`;
+    zoomReadout.textContent = isFitWidth ? 'फिट' : `${Math.round(userZoomFactor * 100)}%`;
+
+    pdfPagesStack.innerHTML = `
+      <div class="viewport-state-card">
+        <div class="loader-spinner"></div>
+        <div style="font-size:0.96rem;font-weight:800;color:#ffffff;">📖 ${item.title}</div>
+        <div style="font-size:0.82rem;color:#93c5fd;font-weight:700;" id="pdfLoadPctText">नोट्स लोड हो रहे हैं... कृपया प्रतीक्षा करें</div>
+        <div class="load-bar-track"><div class="load-bar-fill" id="pdfLoadBarFill"></div></div>
+      </div>
+    `;
+    pdfViewport.scrollTop = 0;
+
+    if (!window.pdfjsLib) {
+      renderPdfError(item, 'PDF रीडर लाइब्रेरी लोड नहीं हो सकी। कृपया इंटरनेट जाँचें और पेज रिफ्रेश करें।');
+      return;
+    }
+
+    try {
+      const loadingTask = pdfjsLib.getDocument({
+        url: item.file,
+        disableAutoFetch: false,
+        disableStream: false
+      });
+
+      loadingTask.onProgress = (prog) => {
+        if (token !== activeRenderToken) return;
+        const pctEl = document.getElementById('pdfLoadPctText');
+        const fillEl = document.getElementById('pdfLoadBarFill');
+        if (prog && prog.total > 0) {
+          const pct = Math.min(100, Math.round((prog.loaded / prog.total) * 100));
+          if (pctEl) pctEl.textContent = `नोट्स लोड हो रहे हैं... ${pct}%`;
+          if (fillEl) fillEl.style.width = `${Math.max(12, pct)}%`;
+        }
+      };
+
+      const pdfDoc = await loadingTask.promise;
+      if (token !== activeRenderToken) return;
+
+      currentPdfDoc = pdfDoc;
+      currentTotalPages = pdfDoc.numPages;
+
+      // Populate Page Jump Dropdown
+      let optsHtml = '';
+      for (let p = 1; p <= currentTotalPages; p++) {
+        optsHtml += `<option value="${p}">पेज ${p} / ${currentTotalPages}</option>`;
+      }
+      pageSelect.innerHTML = optsHtml;
+      setToolbarEnabled(true);
+
+      const savedPg = parseInt(savedPageMap[`ch_${item.ch}`] || '1', 10);
+      const targetPage = (savedPg >= 1 && savedPg <= currentTotalPages) ? savedPg : 1;
+
+      await buildPageSlotsAndObserve(token, targetPage);
+
+      if (targetPage > 1 && token === activeRenderToken) {
+        resumeBadge.textContent = `🔖 पेज ${targetPage} से जारी`;
+        resumeBadge.style.display = 'inline-block';
+        scrollToPageNumber(targetPage, 'auto');
+      } else {
+        resumeBadge.style.display = 'none';
+      }
+    } catch (err) {
+      if (token !== activeRenderToken) return;
+      renderPdfError(item, `फ़ाइल (${item.file}) लोड करने में समस्या आ रही है। कृपया इंटरनेट कनेक्शन जाँचें या पुनः प्रयास करें।`);
+    }
+  }
+
+  function renderPdfError(item, msg) {
+    setToolbarEnabled(false);
+    pdfPagesStack.innerHTML = `
+      <div class="viewport-state-card">
+        <div style="font-size:2.2rem;">⚠️</div>
+        <h3 style="font-size:1.05rem;font-weight:800;color:#fca5a5;">नोट्स लोड नहीं हो सके</h3>
+        <p style="font-size:0.86rem;color:#cbd5e1;max-width:420px;">${msg}</p>
+        <button class="tb-btn accent-tb" style="height:40px;padding:0 18px;font-size:0.86rem;" onclick="openChapterInViewer(${item.ch}, false)">🔄 पुनः प्रयास करें</button>
+      </div>
+    `;
+  }
+
+  async function buildPageSlotsAndObserve(token, focusPage = 1) {
+    if (!currentPdfDoc || token !== activeRenderToken) return;
+    clearObservers();
+
+    const firstPage = await currentPdfDoc.getPage(1);
+    if (token !== activeRenderToken) return;
+
+    const unscaledVp = firstPage.getViewport({ scale: 1 });
+    const availWidth = Math.max(260, pdfViewport.clientWidth - 28);
+    baseFitScale = availWidth / unscaledVp.width;
+
+    const effectiveScale = isFitWidth ? baseFitScale : (baseFitScale * userZoomFactor);
+    const estWidth = Math.round(unscaledVp.width * effectiveScale);
+    const estHeight = Math.round(unscaledVp.height * effectiveScale);
+
+    zoomReadout.textContent = isFitWidth ? 'फिट' : `${Math.round(userZoomFactor * 100)}%`;
+
+    pdfPagesStack.innerHTML = '';
+    const frag = document.createDocumentFragment();
+    for (let p = 1; p <= currentTotalPages; p++) {
+      const slot = document.createElement('div');
+      slot.className = 'pdf-page-slot';
+      slot.id = `pdfPageSlot_${p}`;
+      slot.dataset.pageNum = String(p);
+      slot.style.width = `${estWidth}px`;
+      slot.style.minHeight = `${estHeight}px`;
+      slot.innerHTML = `
+        <span class="page-num-pill">पेज ${p}</span>
+        <div class="page-placeholder-msg">⏳ पेज ${p} तैयार हो रहा है...</div>
+      `;
+      frag.appendChild(slot);
+    }
+    pdfPagesStack.appendChild(frag);
+
+    // Lazy Render Observer (Smooth & Memory-Safe on Android Phones)
+    renderObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const pNum = parseInt(entry.target.dataset.pageNum, 10);
+          renderSinglePage(pNum, effectiveScale, token);
+        }
+      });
+    }, {
+      root: pdfViewport,
+      rootMargin: '500px 0px',
+      threshold: 0.01
+    });
+
+    // Active Page Tracker Observer (for Auto-Resume + Page Indicator)
+    pageTrackObserver = new IntersectionObserver((entries) => {
+      let bestPage = null;
+      let bestRatio = 0;
+      entries.forEach(entry => {
+        if (entry.isIntersecting && entry.intersectionRatio > bestRatio) {
+          bestRatio = entry.intersectionRatio;
+          bestPage = parseInt(entry.target.dataset.pageNum, 10);
+        }
+      });
+      if (bestPage !== null && bestPage !== currentVisiblePage) {
+        updateVisiblePageUI(bestPage);
+      }
+    }, {
+      root: pdfViewport,
+      threshold: [0.25, 0.5, 0.75]
+    });
+
+    for (let p = 1; p <= currentTotalPages; p++) {
+      const slot = document.getElementById(`pdfPageSlot_${p}`);
+      if (slot) {
+        renderObserver.observe(slot);
+        pageTrackObserver.observe(slot);
+      }
+    }
+
+    // Eagerly render focus page and neighbor for instant feel
+    renderSinglePage(focusPage, effectiveScale, token);
+    if (focusPage + 1 <= currentTotalPages) renderSinglePage(focusPage + 1, effectiveScale, token);
+    updateVisiblePageUI(focusPage);
+  }
+
+  async function renderSinglePage(pageNum, scale, token) {
+    if (!currentPdfDoc || token !== activeRenderToken) return;
+    if (renderedPagesSet.has(pageNum) || renderingPagesSet.has(pageNum)) return;
+
+    const slot = document.getElementById(`pdfPageSlot_${pageNum}`);
+    if (!slot) return;
+
+    renderingPagesSet.add(pageNum);
+    try {
+      const page = await currentPdfDoc.getPage(pageNum);
+      if (token !== activeRenderToken) return;
+
+      const dpr = Math.min(window.devicePixelRatio || 1, 2);
+      const viewport = page.getViewport({ scale: scale });
+
+      const canvas = document.createElement('canvas');
+      const ctx = canvas.getContext('2d', { alpha: false });
+      canvas.width = Math.floor(viewport.width * dpr);
+      canvas.height = Math.floor(viewport.height * dpr);
+      canvas.style.width = `${Math.floor(viewport.width)}px`;
+      canvas.style.height = `${Math.floor(viewport.height)}px`;
+      canvas.setAttribute('draggable', 'false');
+
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, viewport.width, viewport.height);
+
+      await page.render({ canvasContext: ctx, viewport: viewport }).promise;
+      if (token !== activeRenderToken) return;
+
+      // Bake subtle protective watermark directly onto rendered canvas
+      drawPageWatermark(ctx, viewport.width, viewport.height);
+
+      slot.style.width = `${Math.floor(viewport.width)}px`;
+      slot.style.minHeight = `${Math.floor(viewport.height)}px`;
+      slot.innerHTML = '';
+      slot.appendChild(canvas);
+
+      const badge = document.createElement('span');
+      badge.className = 'page-num-pill';
+      badge.textContent = `पेज ${pageNum}`;
+      slot.appendChild(badge);
+
+      renderedPagesSet.add(pageNum);
+    } catch (e) {
+      // Allow retry if scrolled back
+    } finally {
+      renderingPagesSet.delete(pageNum);
+    }
+  }
+
+  function drawPageWatermark(ctx, w, h) {
+    ctx.save();
+    // Subtle diagonal center watermark
+    ctx.translate(w / 2, h / 2);
+    ctx.rotate(-26 * Math.PI / 180);
+    const fontSize = Math.max(16, Math.min(34, Math.round(w * 0.052)));
+    ctx.font = `700 ${fontSize}px Poppins, sans-serif`;
+    ctx.fillStyle = 'rgba(30, 58, 138, 0.085)';
+    ctx.textAlign = 'center';
+    ctx.textBaseline = 'middle';
+    ctx.fillText('© Gyanu AI by Rishi Sir', 0, 0);
+    ctx.restore();
+
+    // Subtle bottom brand strip
+    ctx.save();
+    const footSize = Math.max(9, Math.min(12, Math.round(w * 0.018)));
+    ctx.font = `600 ${footSize}px Poppins, sans-serif`;
+    ctx.fillStyle = 'rgba(30, 58, 138, 0.35)';
+    ctx.textAlign = 'right';
+    ctx.textBaseline = 'bottom';
+    ctx.fillText('© 2026 Gyanu AI by Rishi Sir', w - 10, h - 6);
+    ctx.restore();
+  }
+
+  function updateVisiblePageUI(pageNum) {
+    currentVisiblePage = pageNum;
+    if (pageSelect.options.length >= pageNum) {
+      pageSelect.value = String(pageNum);
+    }
+    document.getElementById('prevPageBtn').disabled = (pageNum <= 1);
+    document.getElementById('nextPageBtn').disabled = (pageNum >= currentTotalPages);
+
+    savedPageMap[`ch_${currentCh}`] = pageNum;
+    safeSetStorage(KEY_PAGE_MAP, JSON.stringify(savedPageMap));
+  }
+
+  function scrollToPageNumber(pageNum, behavior = 'smooth') {
+    const slot = document.getElementById(`pdfPageSlot_${pageNum}`);
+    if (!slot) return;
+    pdfViewport.scrollTo({
+      top: Math.max(0, slot.offsetTop - 10),
+      behavior: behavior
+    });
+    updateVisiblePageUI(pageNum);
+  }
+
+  function stepPage(delta) {
+    if (!currentPdfDoc) return;
+    const next = Math.max(1, Math.min(currentTotalPages, currentVisiblePage + delta));
+    scrollToPageNumber(next, 'smooth');
+  }
+
+  function jumpToSelectedPage() {
+    const p = parseInt(pageSelect.value, 10);
+    if (p >= 1 && p <= currentTotalPages) {
+      scrollToPageNumber(p, 'smooth');
+    }
+  }
+
+  function changeZoom(delta) {
+    if (!currentPdfDoc) return;
+    isFitWidth = false;
+    userZoomFactor = Math.max(0.6, Math.min(2.2, +(userZoomFactor + delta).toFixed(2)));
+    rerenderAtCurrentPage();
+  }
+
+  function resetFitWidth() {
+    if (!currentPdfDoc) return;
+    isFitWidth = true;
+    userZoomFactor = 1.0;
+    rerenderAtCurrentPage();
+  }
+
+  async function rerenderAtCurrentPage() {
+    if (!currentPdfDoc) return;
+    const keepPage = currentVisiblePage;
+    activeRenderToken++;
+    const tok = activeRenderToken;
+    await buildPageSlotsAndObserve(tok, keepPage);
+    if (tok === activeRenderToken) {
+      scrollToPageNumber(keepPage, 'auto');
+    }
+  }
+
+  function toggleFullscreenReader() {
+    const card = document.getElementById('pdfViewerCard');
+    const btn = document.getElementById('fsToggleBtn');
+    isFullscreen = !isFullscreen;
+    card.classList.toggle('fullscreen-reader', isFullscreen);
+    document.body.classList.toggle('fs-lock', isFullscreen);
+    btn.textContent = isFullscreen ? '✕ सामान्य व्यू' : '⛶ बड़ी स्क्रीन';
+
+    if (currentPdfDoc && isFitWidth) {
+      setTimeout(() => rerenderAtCurrentPage(), 120);
+    }
+  }
+
+  window.addEventListener('resize', () => {
+    if (!currentPdfDoc || !isFitWidth) return;
+    clearTimeout(resizeTimer);
+    resizeTimer = setTimeout(() => rerenderAtCurrentPage(), 220);
+  });
+
+  /* ================= 5. CHAPTER NAVIGATION, PROGRESS & BOOKSHELF ================= */
+  function prevChapter() {
+    if (currentCh > 1) openChapterInViewer(currentCh - 1, false);
+  }
+
+  function nextChapter() {
+    if (currentCh < notesData.length) openChapterInViewer(currentCh + 1, false);
+  }
+
+  function updateMainDoneBtn() {
+    const btn = document.getElementById('mainDoneBtn');
+    const isDone = readChapters.includes(currentCh);
+    if (isDone) {
+      btn.innerHTML = '🎉 पढ़ लिया (Completed)';
+      btn.style.background = '#16a34a';
+    } else {
+      btn.innerHTML = '✅ पढ़ लिया टिक करें';
+      btn.style.background = '#f97316';
+    }
+  }
+
+  function toggleReadStatus(chNum, event) {
+    if (event) event.stopPropagation();
+    const idx = readChapters.indexOf(chNum);
+    if (idx > -1) {
+      readChapters.splice(idx, 1);
+    } else {
+      readChapters.push(chNum);
+      launchConfetti();
+      showToast(`🎉 शाबाश! अध्याय ${chNum} पूरा चिह्नित किया गया!`);
+    }
+    safeSetStorage(KEY_READ, JSON.stringify(readChapters));
+    updateStats();
+    updateMainDoneBtn();
+    populateDropdown();
+    renderBookshelf();
+  }
+
+  function markCurrentRead() {
+    toggleReadStatus(currentCh);
+  }
+
+  function updateStats() {
+    const total = notesData.length;
+    const liveCount = notesData.filter(x => x.ready).length;
+    const done = readChapters.length;
+    const pct = total ? Math.round((done / total) * 100) : 0;
+
+    document.getElementById('statLive').textContent = liveCount;
+    document.getElementById('statDone').textContent = `${done} / ${total}`;
+    document.getElementById('statPct').textContent = `${pct}%`;
+    document.getElementById('progressBar').style.width = `${pct}%`;
+  }
+
+  function filterNotes(cat, btnEl) {
+    currentFilter = cat;
+    document.querySelectorAll('.filter-tab').forEach(b => b.classList.remove('active'));
+    btnEl.classList.add('active');
+    renderBookshelf();
+  }
+
+  function renderBookshelf() {
+    const grid = document.getElementById('bookshelfGrid');
+    const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+
+    const filtered = notesData.filter(item => {
+      const matchCat =
+        currentFilter === 'all' ||
+        (currentFilter === 'live' && item.ready) ||
+        item.cat === currentFilter;
+      const matchSearch =
+        !q ||
+        item.title.toLowerCase().includes(q) ||
+        item.summary.toLowerCase().includes(q) ||
+        item.points.join(' ').toLowerCase().includes(q) ||
+        String(item.ch).includes(q);
+      return matchCat && matchSearch;
+    });
+
+    if (filtered.length === 0) {
+      grid.innerHTML = `<div class="note-card" style="grid-column:1/-1;text-align:center;"><div class="nc-title">कोई अध्याय नहीं मिला। कृपया फ़िल्टर बदलें या दूसरा शब्द खोजें।</div></div>`;
+      return;
+    }
+
+    grid.innerHTML = filtered.map(item => {
+      const isReading = item.ch === currentCh;
+      const isDone = readChapters.includes(item.ch);
+      const catClass = item.cat === 'chem' ? 'cat-chem' : (item.cat === 'bio' ? 'cat-bio' : 'cat-phy');
+      const savedPg = savedPageMap[`ch_${item.ch}`] || 0;
+
+      const statusHtml = item.ready
+        ? `<span class="nc-status-badge status-live">${savedPg > 1 && !isDone ? `🔖 पेज ${savedPg}` : '🟢 HD नोट्स उपलब्ध'}</span>`
+        : `<span class="nc-status-badge status-soon">⏳ जल्द आ रहा है</span>`;
+
+      const primaryBtnText = item.ready
+        ? (isReading ? '📖 अभी खुल रहा है' : '📖 नोट्स पढ़ें')
+        : (isReading ? '⚡ चीट-शीट खुली है' : '⚡ चीट-शीट देखें');
+
+      return `
+        <article class="note-card ${isReading ? 'active-reading' : ''} ${isDone ? 'read-done' : ''} ${!item.ready ? 'coming-soon-card' : ''}">
+          <div>
+            <div class="nc-top">
+              <span class="nc-cat-badge ${catClass}">${item.catLabel}</span>
+              ${statusHtml}
+            </div>
+            <div class="nc-title">${item.title}</div>
+            <div class="nc-summary">📌 ${item.summary}</div>
+          </div>
+          <div class="nc-btn-group">
+            <button class="nc-btn btn-read ${!item.ready ? 'soon-btn' : ''} ${isReading ? 'active-btn' : ''}" onclick="openChapterInViewer(${item.ch}, true)">
+              ${primaryBtnText}
+            </button>
+            <button class="nc-btn btn-tick ${isDone ? 'is-done' : ''}" onclick="toggleReadStatus(${item.ch}, event)">
+              ${isDone ? '✅ पढ़ लिया' : '☑️ टिक करें'}
+            </button>
+          </div>
+        </article>
+      `;
+    }).join('');
+  }
+
+  /* ================= 6. MODALS, INTRO AUDIO, THEME & RESET ================= */
+  function toggleDarkMode() {
+    document.body.classList.toggle('dark-mode');
+    const isDark = document.body.classList.contains('dark-mode');
+    safeSetStorage(KEY_DARK, isDark ? 'true' : 'false');
+    document.getElementById('themeBtn').innerHTML = isDark ? '☀️ लाइट' : '🌙 नाइट';
+  }
+
+  function openNameModal() {
+    stopIntroAudio();
+    document.getElementById('studentNameInput').value = safeGetStorage(KEY_NAME) || '';
+    document.getElementById('nameModal').classList.add('open');
+  }
+
+  function closeNameModal() {
+    document.getElementById('nameModal').classList.remove('open');
+  }
+
+  function saveStudentName() {
+    const val = (document.getElementById('studentNameInput').value || '').trim();
+    if (val) {
+      safeSetStorage(KEY_NAME, val);
+      document.getElementById('studentGreeting').textContent = `स्वागत है, ${val}! आज किस अध्याय के नोट्स पढ़ें?`;
+    }
+    closeNameModal();
+  }
+
+  function openIntroModal() {
+    document.getElementById('introModal').classList.add('open');
+  }
+
+  function closeIntroModal() {
+    stopIntroAudio();
+    document.getElementById('introModal').classList.remove('open');
+  }
+
+  function playIntroAudio() {
+    stopIntroAudio();
+    const mp3 = document.getElementById('customIntroAudio');
+    const playPromise = mp3.play();
+    if (playPromise !== undefined) {
+      playPromise.catch(() => speakIntroFallback());
+    } else {
+      speakIntroFallback();
+    }
+  }
+
+  function speakIntroFallback() {
+    if (!('speechSynthesis' in window)) return;
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(INTRO_SCRIPT_TEXT);
+    u.lang = 'hi-IN';
+    u.rate = 0.94;
+    window.speechSynthesis.speak(u);
+  }
+
+  function stopIntroAudio() {
+    const mp3 = document.getElementById('customIntroAudio');
+    if (mp3) { mp3.pause(); mp3.currentTime = 0; }
+    if ('speechSynthesis' in window) window.speechSynthesis.cancel();
+  }
+
+  function openResetModal() {
+    stopIntroAudio();
+    document.getElementById('resetChBtn').textContent = `📌 केवल अध्याय ${currentCh} रीसेट करें`;
+    document.getElementById('resetModal').classList.add('open');
+  }
+
+  function closeResetModal() {
+    document.getElementById('resetModal').classList.remove('open');
+  }
+
+  function confirmReset(scope) {
+    if (scope === 'chapter') {
+      readChapters = readChapters.filter(c => c !== currentCh);
+      delete savedPageMap[`ch_${currentCh}`];
+      safeSetStorage(KEY_READ, JSON.stringify(readChapters));
+      safeSetStorage(KEY_PAGE_MAP, JSON.stringify(savedPageMap));
+      resumeBadge.style.display = 'none';
+      if (currentPdfDoc) scrollToPageNumber(1, 'smooth');
+      showToast(`🔄 अध्याय ${currentCh} की रीडिंग प्रोग्रेस रीसेट हो गई!`);
+    } else {
+      readChapters = [];
+      savedPageMap = {};
+      safeRemoveStorage(KEY_READ);
+      safeRemoveStorage(KEY_PAGE_MAP);
+      resumeBadge.style.display = 'none';
+      if (currentPdfDoc) scrollToPageNumber(1, 'smooth');
+      showToast('🔄 सभी अध्यायों की रीडिंग प्रोग्रेस रीसेट हो गई!');
+    }
+    closeResetModal();
+    updateStats();
+    updateMainDoneBtn();
+    populateDropdown();
+    renderBookshelf();
+  }
+
+  function showToast(msg, duration = 2900) {
+    const el = document.getElementById('toastBox');
+    el.textContent = msg;
+    el.classList.add('show');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove('show'), duration);
+  }
+
+  function launchConfetti() {
+    const colors = ['#f97316', '#2563eb', '#16a34a', '#eab308', '#ec4899'];
+    for (let i = 0; i < 28; i++) {
+      const el = document.createElement('div');
+      el.className = 'confetti-piece';
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+      el.style.animationDuration = (1.5 + Math.random() * 1.5) + 's';
+      document.body.appendChild(el);
+      setTimeout(() => el.remove(), 3000);
+    }
+  }
+
+  /* Keyboard Shortcuts for PC & Smart Board */
+  document.addEventListener('keydown', e => {
+    const tag = (e.target && e.target.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'select' || tag === 'textarea') return;
+    if (e.key === 'Escape') {
+      if (isFullscreen) toggleFullscreenReader();
+      closeIntroModal();
+      closeNameModal();
+      closeResetModal();
+      return;
+    }
+    if (document.querySelector('.modal-backdrop.open')) return;
+    if (!currentPdfDoc) return;
+    if (e.key === 'ArrowRight' || e.key === 'PageDown') {
+      e.preventDefault();
+      stepPage(1);
+    } else if (e.key === 'ArrowLeft' || e.key === 'PageUp') {
+      e.preventDefault();
+      stepPage(-1);
+    } else if (e.key === '+' || e.key === '=') {
+      e.preventDefault();
+      changeZoom(0.15);
+    } else if (e.key === '-') {
+      e.preventDefault();
+      changeZoom(-0.15);
+    }
+  });
+
+  window.addEventListener('DOMContentLoaded', initLibrary);
+</script>
+</body>
+</html>
